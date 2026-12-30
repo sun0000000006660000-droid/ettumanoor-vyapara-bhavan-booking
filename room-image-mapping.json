@@ -1,0 +1,150 @@
+{
+  "project": "Ettumanoor Vyapara Bhavan website corrections",
+  "venue": "Ettumanoor Vyapara Bhavan, Ettumanoor, Kottayam, Kerala, India",
+  "google_maps": "https://share.google/tR1d3Q8loUNbGGexV",
+  "total_room_photos": 13,
+  "total_hall_photos": 11,
+  "tariff_policy": "Fixed 24-hour room tariff (minimum base rate). During high-demand seasonal periods such as Sree Mahadeva Temple Ulsavam or exam dates, rates may increase and never decrease below the fixed tariff.",
+  "room_photos": [
+    {
+      "room_number": "301",
+      "room_type": "Non-A/C 4-Bedded",
+      "listed_price_inr": 1800,
+      "cover": "assets/rooms/room-301-01.jpg",
+      "images": [
+        "assets/rooms/room-301-01.jpg",
+        "assets/rooms/room-301-02.jpg"
+      ],
+      "status": "2 original photographs mapped"
+    },
+    {
+      "room_number": "302",
+      "room_type": "Non-A/C Double with Sit-out",
+      "listed_price_inr": 1475,
+      "cover": "assets/rooms/room-302-01.jpg",
+      "images": [
+        "assets/rooms/room-302-01.jpg",
+        "assets/rooms/room-302-02.jpg"
+      ],
+      "status": "2 original photographs mapped",
+      "notes": "Two photographs supplied in the correction ZIP (room interior and sit-out area)."
+    },
+    {
+      "room_number": "303",
+      "room_type": "A/C Double Deluxe",
+      "listed_price_inr": 1875,
+      "cover": "assets/rooms/room-303-01.jpg",
+      "images": [
+        "assets/rooms/room-303-01.jpg"
+      ],
+      "status": "1 original photograph mapped"
+    },
+    {
+      "room_number": "304",
+      "room_type": "A/C Double Deluxe",
+      "listed_price_inr": 1875,
+      "cover": "assets/rooms/room-304-01.jpg",
+      "images": [
+        "assets/rooms/room-304-01.jpg"
+      ],
+      "status": "1 original photograph mapped"
+    },
+    {
+      "room_number": "305",
+      "room_type": "A/C Suite",
+      "listed_price_inr": 3600,
+      "cover": "assets/rooms/room-305-02.jpg",
+      "images": [
+        "assets/rooms/room-305-02.jpg",
+        "assets/rooms/room-305-01.jpg"
+      ],
+      "status": "2 original photographs mapped"
+    },
+    {
+      "room_number": "306",
+      "room_type": "Non-A/C Mini Double",
+      "listed_price_inr": 750,
+      "cover": "assets/rooms/room-306-01.jpg",
+      "images": [
+        "assets/rooms/room-306-01.jpg"
+      ],
+      "status": "1 original photograph mapped"
+    },
+    {
+      "room_number": "307",
+      "room_type": "Non-A/C Deluxe",
+      "listed_price_inr": 1450,
+      "cover": "assets/rooms/room-307-02.jpg",
+      "images": [
+        "assets/rooms/room-307-02.jpg",
+        "assets/rooms/room-307-01.jpg"
+      ],
+      "status": "2 original photographs mapped"
+    },
+    {
+      "room_number": "308",
+      "room_type": "A/C Double",
+      "listed_price_inr": 1550,
+      "cover": "assets/rooms/room-308-01.jpg",
+      "images": [
+        "assets/rooms/room-308-01.jpg"
+      ],
+      "status": "1 original photograph mapped"
+    },
+    {
+      "room_number": "309",
+      "room_type": "Non-A/C Double",
+      "listed_price_inr": 1200,
+      "cover": "assets/rooms/room-309-01.jpg",
+      "images": [
+        "assets/rooms/room-309-01.jpg"
+      ],
+      "status": "1 original photograph mapped"
+    }
+  ],
+  "hall_photos": [
+    {
+      "hall": "Main Hall",
+      "capacity": "350–400 seating",
+      "listed_price_inr": 24500,
+      "sound_system_inr": 5000,
+      "images": [
+        "assets/halls/hall-photo-01.jpg",
+        "assets/halls/hall-photo-03.jpg",
+        "assets/halls/hall-photo-05.jpg",
+        "assets/halls/hall-photo-04.jpg",
+        "assets/halls/hall-photo-02.jpg"
+      ]
+    },
+    {
+      "hall": "Top Hall",
+      "capacity": "200 seating",
+      "listed_price_inr": 12500,
+      "sound_system_inr": null,
+      "images": [
+        "assets/halls/hall-photo-07.jpg",
+        "assets/halls/hall-photo-08.jpg",
+        "assets/halls/hall-photo-06.jpg"
+      ]
+    },
+    {
+      "hall": "Lords Hall",
+      "capacity": "Maximum 70 people",
+      "listed_price_inr": 4500,
+      "sound_system_inr": 750,
+      "images": [
+        "assets/halls/hall-photo-09.jpg",
+        "assets/halls/hall-photo-10.jpg"
+      ]
+    },
+    {
+      "hall": "Common's Hall",
+      "capacity": "Maximum 70 people",
+      "listed_price_inr": 2500,
+      "sound_system_inr": 750,
+      "images": [
+        "assets/halls/hall-photo-11.jpg"
+      ]
+    }
+  ]
+}

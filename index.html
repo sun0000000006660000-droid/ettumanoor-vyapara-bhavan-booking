@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore guest rooms and event halls at Ettumanoor Vyapara Bhavan, Ettumanoor, Kottayam, Kerala. View supplied room and hall rates, submit booking enquiries, and get directions on Google Maps.">
+  <title>Ettumanoor Vyapara Bhavan | Guest Rooms &amp; Event Hall Booking</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23142436' stroke='%23B8842E' stroke-width='3'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='22' font-weight='700' text-anchor='middle' fill='%23D6A756'%3EEVB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Info Strip -->
+  <div class="topbar">
+    <span class="topbar-item">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Ettumanoor, Kottayam, Kerala, India
+    </span>
+    <span class="topbar-item">Guest House · Marriage Halls · Conference Spaces</span>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <span class="scroll-progress" id="scrollProgress" aria-hidden="true"></span>
+    <a class="brand" href="#top" aria-label="Ettumanoor Vyapara Bhavan Home">
+      <span class="brand-mark" aria-hidden="true">EVB</span>
+      <span class="brand-text">
+        <span class="brand-title">Ettumanoor</span>
+        <span class="brand-sub">Vyapara Bhavan</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+      <a class="nav-link" href="#rooms">Guest Rooms</a>
+      <a class="nav-link" href="#halls">Event Halls</a>
+      <a class="nav-link" href="#booking">Booking &amp; Rates</a>
+      <a class="nav-link" href="#gallery">Gallery</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="icon-btn" id="openAdminBtn" aria-label="Administrator dashboard">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span class="hide-xs">Admin</span>
+      </button>
+
+      <button type="button" class="icon-btn" id="openBookingsBtn" aria-label="View saved booking requests">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <span class="hide-xs">Requests</span>
+        <span class="badge-count" id="bookingsCountBadge" style="background:var(--navy)">0</span>
+      </button>
+
+      <button type="button" class="icon-btn" id="openCartBtn" aria-label="Open booking selection">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="hide-xs">Selection</span>
+        <span class="badge-count" id="cartCountBadge">0</span>
+      </button>
+
+      <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Carousel -->
+    <section class="hero" aria-label="Ettumanoor Vyapara Bhavan showcase">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide active" style="background-image:url('assets/halls/hall-photo-01.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/halls/hall-photo-09.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/halls/hall-photo-03.jpg')"></div>
+        <div class="hero-slide" style="background-image:url('assets/rooms/room-305-02.jpg')"></div>
+      </div>
+      <div class="hero-scrim"></div>
+
+      <div class="hero-content">
+        <div>
+          <span class="eyebrow">Temple Road · Ettumanoor · Kottayam, Kerala</span>
+          <h1>Welcome to Ettumanoor Vyapara Bhavan</h1>
+          <p class="hero-lead">Guest rooms and event halls for weddings, receptions, meetings, conferences, family functions, celebrations, and comfortable stays in Ettumanoor.</p>
+          <div class="hero-actions">
+            <a href="#rooms" class="btn btn-primary btn-lg">Book a Room</a>
+            <a href="#halls" class="btn btn-ghost-light btn-lg">Book a Hall</a>
+            <a href="#contact" class="btn btn-ghost-light btn-lg">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Venue highlights">
+          <div class="hero-stat">
+            <strong>9</strong>
+            <span>Guest Rooms</span>
+          </div>
+          <div class="hero-stat">
+            <strong>4</strong>
+            <span>Event Halls</span>
+          </div>
+          <div class="hero-stat">
+            <strong>400</strong>
+            <span>Max Seating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero slide selector">
+        <button class="hero-dot active" type="button" data-slide="0" aria-label="View slide 1"></button>
+        <button class="hero-dot" type="button" data-slide="1" aria-label="View slide 2"></button>
+        <button class="hero-dot" type="button" data-slide="2" aria-label="View slide 3"></button>
+        <button class="hero-dot" type="button" data-slide="3" aria-label="View slide 4"></button>
+      </div>
+    </section>
+
+    <!-- Quick Enquiry Bar -->
+    <div class="quick-book-wrap reveal">
+      <form class="quick-book-bar" id="quickBookForm">
+        <div class="field-group">
+          <label class="field-label" for="quickSpace">Select Room or Hall</label>
+          <select id="quickSpace" class="control"></select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="quickDate">Preferred Date</label>
+          <input id="quickDate" type="date" class="control" required>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="quickSession">Session / Stay Option</label>
+          <select id="quickSession" class="control"></select>
+        </div>
+        <button type="submit" class="btn btn-navy btn-lg">Select Date &amp; Rate</button>
+      </form>
+    </div>
+
+    <!-- Nine Guest Rooms -->
+    <section class="section" id="rooms">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-dark">Stay With Us</span>
+          <h2>Guest Rooms</h2>
+          <p>Nine guest room options rented for <strong>24 hours</strong> at their fixed supplied tariff (minimum base rate). During high-demand periods such as <strong>Sree Mahadeva Temple Ulsavam</strong> or <strong>exam dates</strong>, rates may increase — they never decrease below the fixed tariff. Please confirm final seasonal tariff and availability with the venue.</p>
+        </div>
+
+        <div class="tabs-center reveal">
+          <div class="pill-tabs" id="roomFilterTabs" role="tablist" aria-label="Filter guest rooms">
+            <span class="pill-indicator" id="roomFilterIndicator"></span>
+            <button type="button" class="pill-tab active" data-filter="all" role="tab" aria-selected="true">All Rooms (9)</button>
+            <button type="button" class="pill-tab" data-filter="ac" role="tab" aria-selected="false">A/C Rooms (4)</button>
+            <button type="button" class="pill-tab" data-filter="non-ac" role="tab" aria-selected="false">Non-A/C Rooms (5)</button>
+          </div>
+        </div>
+
+        <div class="rooms-grid" id="roomsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Four Event Halls -->
+    <section class="section section-alt" id="halls">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-dark">Celebrate &amp; Gather</span>
+          <h2>Event Halls</h2>
+          <p>Four halls suited for weddings, receptions, meetings, conferences, family functions, and celebrations. Verified capacities, features, and hall rent shown as supplied.</p>
+        </div>
+
+        <div class="hall-grid" id="hallGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Booking Calendar & Session Rate Estimator -->
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-dark">Plan Your Date</span>
+          <h2>Booking Calendar &amp; Session Rate Setup</h2>
+          <p>Choose a room or hall, select your date and session (or check-in and check-out dates for rooms), and submit a booking request. Live availability requires connecting the venue database.</p>
+        </div>
+
+        <div class="booking-shell reveal">
+          <div class="booking-toolbar">
+            <div class="toolbar-left">
+              <div class="pill-tabs dark" id="bookingModeTabs" role="tablist" aria-label="Calendar mode">
+                <span class="pill-indicator" id="bookingModeIndicator"></span>
+                <button type="button" class="pill-tab active" data-mode="calendar" role="tab" aria-selected="true">Date &amp; Session Picker</button>
+                <button type="button" class="pill-tab" data-mode="setup" role="tab" aria-selected="false">Session Rate Estimator Setup</button>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="jumpToCheckoutBtn">
+              Review Selection (<span id="toolbarCartCount">0</span>)
+            </button>
+          </div>
+
+          <!-- Panel 1: Calendar & Session Picker -->
+          <div class="booking-panel active" id="panelCalendar">
+            <div class="calendar-layout">
+              <div class="calendar-pane">
+                <div class="cal-header">
+                  <div class="field-group cal-space-select">
+                    <label class="field-label" for="calSpaceSelect">Selected Room or Hall</label>
+                    <select id="calSpaceSelect" class="control"></select>
+                  </div>
+
+                  <div class="cal-month-nav">
+                    <button type="button" class="circle-btn" id="prevMonthBtn" aria-label="Previous month">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+                    </button>
+                    <div class="cal-month-title" id="calMonthTitle">December 2026</div>
+                    <button type="button" class="circle-btn" id="nextMonthBtn" aria-label="Next month">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="info-banner" style="margin-bottom:14px;">
+                  <strong>Honest Availability Notice:</strong> Live venue database is not connected yet. No fake bookings are displayed — dates shown reflect your own local draft selection and requests saved in this browser.
+                </div>
+
+                <div class="cal-legend">
+                  <span class="legend-item"><i class="dot available"></i> Open for Enquiry</span>
+                  <span class="legend-item"><i class="dot partial"></i> Your Pending Request</span>
+                  <span class="legend-item"><i class="dot peak"></i> High-Demand Seasonal Date</span>
+                  <span class="legend-item"><i class="dot blocked"></i> Locally Marked Unavailable</span>
+                </div>
+
+                <div class="cal-weekdays" aria-hidden="true">
+                  <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+                </div>
+
+                <div class="cal-grid-wrap">
+                  <div class="cal-grid" id="calGrid" role="grid" aria-label="Enquiry date calendar"></div>
+                </div>
+              </div>
+
+              <!-- Side Pane: Session / Stay Selector -->
+              <aside class="session-pane" aria-label="Session and stay options">
+                <div class="session-pane-head">
+                  <span class="eyebrow eyebrow-dark" id="selectedSpaceBadge">Main Hall</span>
+                  <h3 id="selectedDateTitle">Select a Date</h3>
+                  <p id="selectedDateMeta">Choose a date on the calendar to review session pricing or stay duration.</p>
+                </div>
+
+                <div class="peak-notice" id="selectedDatePeakBanner" style="display:none;"></div>
+
+                <!-- Room Check-in / Check-out Helper (visible when a room is selected) -->
+                <div id="roomStayBox" style="display:none;flex-direction:column;gap:10px;">
+                  <div class="stay-dates-row">
+                    <div class="field-group">
+                      <label class="field-label" for="roomCheckIn">Check-in</label>
+                      <input id="roomCheckIn" type="date" class="control">
+                    </div>
+                    <div class="field-group">
+                      <label class="field-label" for="roomCheckOut">Check-out</label>
+                      <input id="roomCheckOut" type="date" class="control">
+                    </div>
+                    <div class="field-group">
+                      <label class="field-label" for="roomGuestsCount">Guests</label>
+                      <input id="roomGuestsCount" type="number" min="1" max="10" value="2" class="control">
+                    </div>
+                  </div>
+                  <div class="stay-estimate-pill" id="roomStaySummary">
+                    <span>1 night stay estimate</span>
+                    <strong>₹0</strong>
+                  </div>
+                  <div class="info-banner" style="margin:0;font-size:12px;">
+                    <strong>Seasonal Tariff Policy:</strong> During high-demand periods (e.g. Sree Mahadeva Temple Ulsavam, exam dates), rates may increase — never below the fixed 24-hour tariff.
+                  </div>
+                </div>
+
+                <!-- Hall Sound System Add-on (visible when a hall is selected) -->
+                <div class="addon-toggle" id="soundAddonBox" style="display:none">
+                  <label for="soundAddonCheckbox">
+                    <input type="checkbox" id="soundAddonCheckbox">
+                    <span id="soundAddonLabel">Add Sound System</span>
+                  </label>
+                  <strong id="soundAddonPrice" style="color:var(--gold)">+₹0</strong>
+                </div>
+
+                <div class="session-cards" id="sessionCards"></div>
+
+                <div class="date-block-row">
+                  <span id="blockStatusText">Local note: open for enquiry</span>
+                  <button type="button" class="btn btn-outline btn-sm" id="toggleBlockDateBtn">Mark Date Locally</button>
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Panel 2: Session Rate Estimator Setup (Local Preview) -->
+          <div class="booking-panel" id="panelSetup">
+            <div class="setup-panel-inner">
+              <div class="info-banner" style="margin-bottom:20px;">
+                <strong>Local Estimator Setup:</strong> Supplied venue rates are preloaded as the <strong>minimum fixed floor</strong> for 24-hour rooms and Full-Day halls. High-demand seasonal rules can only <strong>increase</strong> rates (never decrease below the fixed tariff). Official staff rate management belongs in the authenticated Admin Dashboard once connected.
+              </div>
+
+              <div class="setup-grid">
+                <div class="setup-card">
+                  <h3>Hall Session Split Estimates</h3>
+                  <p>Adjust estimated percentage multipliers relative to supplied Full-Day hall rent.</p>
+                  <div id="hallSessionConfigList"></div>
+                </div>
+                <div class="setup-card">
+                  <h3>Room Tariff Policy</h3>
+                  <p>Rooms are rented only for 24 hours at each room's fixed supplied tariff (floor rate — never reduced).</p>
+                  <div id="roomSessionConfigList"></div>
+                </div>
+              </div>
+
+              <!-- Optional Seasonal High-Demand Periods (Increase Only) -->
+              <div class="setup-card" style="margin-bottom:24px;">
+                <h3>Seasonal High-Demand Rules (Increase Only)</h3>
+                <p>Optionally mark peak periods such as <strong>Sree Mahadeva Temple Ulsavam</strong> or <strong>Exam Dates</strong>. Percentage adjustments are locked to <code>0%</code> or higher so tariffs never drop below the fixed rate. No dates are pre-filled with guesses.</p>
+
+                <div class="quick-fill-row">
+                  <button type="button" class="btn btn-outline btn-sm" data-peak-preset="Sree Mahadeva Temple Ulsavam">+ Preset: Sree Mahadeva Temple Ulsavam</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-peak-preset="Exam Period">+ Preset: Exam Period</button>
+                </div>
+
+                <div class="peak-form-row">
+                  <div class="field-group">
+                    <label class="field-label" for="peakLabel">Seasonal Label</label>
+                    <input id="peakLabel" type="text" class="control" placeholder="e.g., Sree Mahadeva Temple Ulsavam">
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="peakStart">Start Date</label>
+                    <input id="peakStart" type="date" class="control">
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="peakEnd">End Date</label>
+                    <input id="peakEnd" type="date" class="control">
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="peakPercent">Increase (%)</label>
+                    <input id="peakPercent" type="number" min="0" max="200" step="5" value="20" class="control">
+                  </div>
+                  <button type="button" class="btn btn-navy btn-sm" id="addPeakPeriodBtn" style="height:44px;">Add Rule</button>
+                </div>
+
+                <div id="peakPeriodsList" style="margin-top:14px;"></div>
+              </div>
+
+              <h3 style="font-family:var(--font-display);font-size:26px;color:var(--navy);margin:0 0 10px;">Supplied Base Tariffs &amp; Per-Session Estimate Preview</h3>
+              <p style="font-size:13.5px;color:var(--muted);margin:0 0 16px;">Room fixed tariffs cannot be set below the supplied brochure rate. Changes apply locally in this browser only.</p>
+
+              <div class="rate-table-wrap">
+                <table class="rate-table" id="rateOverrideTable">
+                  <thead>
+                    <tr>
+                      <th>Space</th>
+                      <th>Type</th>
+                      <th>Morning Est. (₹)</th>
+                      <th>Evening Est. (₹)</th>
+                      <th>Full Day / 24-Hr Fixed (₹)</th>
+                      <th>Sound System (₹)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="rateOverrideBody"></tbody>
+                </table>
+              </div>
+
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap;">
+                <span style="font-size:12.5px;color:var(--muted);">Saved locally in this browser only.</span>
+                <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                  <button type="button" class="btn btn-outline btn-sm" id="resetDemoDataBtn">Restore Supplied Rates</button>
+                  <button type="button" class="btn btn-primary btn-sm" id="applySetupBackBtn">Back to Calendar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Photo Gallery -->
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-dark">Original Venue Photography</span>
+          <h2>Photo Gallery</h2>
+          <p>All 24 unique supplied photographs of Ettumanoor Vyapara Bhavan's event halls and guest rooms. Tap any photograph to inspect full screen.</p>
+        </div>
+
+        <div class="tabs-center reveal">
+          <div class="pill-tabs" id="galleryFilterTabs" role="tablist" aria-label="Filter photo gallery">
+            <span class="pill-indicator" id="galleryFilterIndicator"></span>
+            <button type="button" class="pill-tab active" data-cat="all" role="tab" aria-selected="true">All Photos (24)</button>
+            <button type="button" class="pill-tab" data-cat="halls" role="tab" aria-selected="false">Halls (11)</button>
+            <button type="button" class="pill-tab" data-cat="rooms" role="tab" aria-selected="false">Guest Rooms (13)</button>
+          </div>
+        </div>
+
+        <div class="masonry-gallery reveal" id="masonryGallery"></div>
+      </div>
+    </section>
+
+    <!-- Contact & Google Maps Section -->
+    <section class="contact-band" id="contact">
+      <div class="contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Contact &amp; Directions</span>
+          <h2>Ettumanoor Vyapara Bhavan</h2>
+          <p style="font-size:17px;color:#F7F1E5;">Ettumanoor, Kottayam, Kerala, India</p>
+          <p style="max-width:540px;margin-top:12px;">For current room and hall availability, booking duration, sound-system charges for Top Hall, taxes, and final confirmation, please visit or enquire through the venue office.</p>
+          <p style="max-width:540px;margin-top:10px;font-size:13px;color:rgba(235,238,242,0.72);">Note: Verified direct phone number, email address, and WhatsApp enquiry number have not yet been supplied and are intentionally omitted here.</p>
+          <div class="maps-actions" style="margin-top:22px;">
+            <a class="btn btn-primary btn-lg" href="https://share.google/tR1d3Q8loUNbGGexV" target="_blank" rel="noopener">Get Directions</a>
+            <a class="btn btn-ghost-light btn-lg" href="https://share.google/tR1d3Q8loUNbGGexV" target="_blank" rel="noopener">View on Google Maps</a>
+          </div>
+        </div>
+
+        <div class="maps-card reveal reveal-delay-1">
+          <div class="maps-card-head">
+            <div class="maps-pin-badge" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <strong style="font-family:var(--font-display);font-size:24px;color:#fff;display:block;line-height:1.1;">Google Maps Location</strong>
+              <span style="font-size:12.5px;color:var(--gold-bright);">Verified Venue Link</span>
+            </div>
+          </div>
+          <p style="margin:0;font-size:13.5px;color:rgba(244,239,231,0.86);">Open the official Google Maps link on your Android phone, tablet, or desktop for accurate turn-by-turn navigation to Ettumanoor Vyapara Bhavan.</p>
+          <a href="https://share.google/tR1d3Q8loUNbGGexV" target="_blank" rel="noopener" style="font-size:12.5px;color:var(--gold-bright);text-decoration:underline;word-break:break-all;">https://share.google/tR1d3Q8loUNbGGexV</a>
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding-top:12px;font-size:12.5px;color:rgba(235,238,242,0.8);display:grid;gap:5px;">
+            <span>• Rates shown exactly as supplied</span>
+            <span>• Top Hall sound charges: confirm with venue</span>
+            <span>• Main Hall &amp; Top Hall include generator backup</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Ettumanoor Vyapara Bhavan · Ettumanoor, Kottayam, Kerala, India</span>
+    <span style="display:flex;gap:16px;flex-wrap:wrap;">
+      <a href="https://share.google/tR1d3Q8loUNbGGexV" target="_blank" rel="noopener" style="color:var(--gold-bright);">Google Maps</a>
+      <button type="button" id="footerAdminBtn" style="background:none;border:0;color:rgba(220,225,232,0.82);padding:0;text-decoration:underline;font-size:13px;">Admin Portal</button>
+    </span>
+  </footer>
+
+  <!-- Floating Selection Bar -->
+  <div class="floating-cart-bar" id="floatingCartBar" aria-live="polite">
+    <div class="fcb-info">
+      <strong id="fcbTitle">0 items selected</strong>
+      <span id="fcbTotal">₹0 estimated</span>
+    </div>
+    <button type="button" class="btn btn-primary btn-sm" id="fcbCheckoutBtn">Review Request</button>
+  </div>
+
+  <!-- Shared Backdrop -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Selection Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="Selected rooms and halls" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Booking Selection</h3>
+      <button type="button" class="circle-btn" data-close="cartDrawer" aria-label="Close selection drawer">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartDrawerBody"></div>
+    <div class="drawer-foot" id="cartDrawerFoot"></div>
+  </aside>
+
+  <!-- Saved Booking Requests Drawer -->
+  <aside class="drawer" id="bookingsDrawer" aria-label="Saved booking requests" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Your Requests</h3>
+      <button type="button" class="circle-btn" data-close="bookingsDrawer" aria-label="Close requests drawer">&times;</button>
+    </div>
+    <div class="drawer-body" id="bookingsDrawerBody"></div>
+    <div class="drawer-foot">
+      <div class="info-banner" style="margin:0">Requests saved in this browser are marked <strong>Pending Venue Confirmation</strong>. Connect the backend database for persistent shared availability and email/desk notifications.</div>
+    </div>
+  </aside>
+
+  <!-- Booking Request & Payment Preference Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="checkoutTitle">Submit Booking Request</h3>
+        <button type="button" class="circle-btn" data-close="checkoutModal" aria-label="Close booking dialog">&times;</button>
+      </div>
+
+      <div class="stepper" id="checkoutStepper">
+        <div class="step-node active" data-step="1">
+          <span class="step-num">1</span>
+          <span class="step-label">Guest &amp; Event Details</span>
+        </div>
+        <div class="step-node" data-step="2">
+          <span class="step-num">2</span>
+          <span class="step-label">Summary &amp; Payment</span>
+        </div>
+        <div class="step-node" data-step="3">
+          <span class="step-num">3</span>
+          <span class="step-label">Reference &amp; Status</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <!-- Step 1: Guest & Event Details -->
+        <div class="checkout-step active" id="checkoutStep1">
+          <div id="checkoutItemPreview" style="margin-bottom:18px;"></div>
+
+          <form id="detailsForm" class="form-grid" novalidate>
+            <div class="field-group">
+              <label class="field-label" for="custName">Full Name *</label>
+              <input id="custName" type="text" class="control" placeholder="Enter your full name" required>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="custPhone">Contact Number *</label>
+              <input id="custPhone" type="tel" class="control" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="custEmail">Email Address</label>
+              <input id="custEmail" type="email" class="control" placeholder="name@example.com">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="custEventType">Event / Booking Category</label>
+              <select id="custEventType" class="control">
+                <option value="Weddings">Weddings</option>
+                <option value="Receptions">Receptions</option>
+                <option value="Meetings">Meetings</option>
+                <option value="Conferences">Conferences</option>
+                <option value="Family Functions">Family Functions</option>
+                <option value="Celebrations">Celebrations</option>
+                <option value="Guest Room Stay">Guest Room Stay</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="custGuests">Expected Guest Count</label>
+              <input id="custGuests" type="number" min="1" max="400" class="control" placeholder="e.g., 50">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="custDuration">Preferred Time &amp; Duration</label>
+              <input id="custDuration" type="text" class="control" placeholder="e.g., Morning 9 AM – 2 PM">
+            </div>
+            <div class="field-group span-2">
+              <label class="field-label" for="custNotes">Additional Enquiry Notes</label>
+              <textarea id="custNotes" rows="2" class="control" placeholder="Sound-system enquiry for Top Hall, check-in timing, or special arrangements..."></textarea>
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 2: Honest Summary & Payment Preference -->
+        <div class="checkout-step" id="checkoutStep2">
+          <div class="gateway-status-banner">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;margin-top:2px;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <div>
+              <strong>Online Payment Gateway Not Connected</strong><br>
+              Valid merchant payment credentials are not configured yet. No card, UPI, or bank transaction is charged here — choose your preferred payment method to attach to your booking request.
+            </div>
+          </div>
+
+          <div id="checkoutSummaryBreakdown" class="receipt-box" style="margin-top:0;margin-bottom:18px;"></div>
+
+          <div class="field-label">Estimated Deposit vs Full Tariff</div>
+          <div class="pay-amount-grid" id="payAmountGrid" style="margin-top:8px;">
+            <button type="button" class="pay-option-card selected" data-paymode="advance">
+              <strong>30% Advance Estimate</strong>
+              <span class="amt" id="advanceAmtDisplay">₹0</span>
+              <small id="balanceRemainingDisplay">Confirm final deposit terms with venue</small>
+            </button>
+            <button type="button" class="pay-option-card" data-paymode="full">
+              <strong>Full Supplied Tariff Estimate</strong>
+              <span class="amt" id="fullAmtDisplay">₹0</span>
+              <small>Excludes any applicable taxes or enquiry add-ons</small>
+            </button>
+          </div>
+
+          <div class="field-label">Preferred Payment Method (To Be Completed After Confirmation)</div>
+          <div class="pay-pref-grid" id="paymentPrefGrid"></div>
+        </div>
+
+        <!-- Step 3: Honest Reference & Pending Status -->
+        <div class="checkout-step" id="checkoutStep3">
+          <div id="receiptBlock">
+            <div style="text-align:center;">
+              <svg class="success-check" viewBox="0 0 72 72" aria-hidden="true">
+                <circle cx="36" cy="36" r="32"/>
+                <path d="M22 37l10 10 19-20"/>
+              </svg>
+              <h3 style="font-family:var(--font-display);font-size:32px;color:var(--navy);margin:4px 0;">Booking Request Saved</h3>
+              <p style="margin:0;color:var(--muted);font-size:14px;">Status: <strong style="color:var(--amber);">Pending Venue Confirmation &amp; Payment</strong></p>
+            </div>
+
+            <div class="receipt-box" id="receiptDetails"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-foot" id="checkoutFoot">
+        <button type="button" class="btn btn-outline" id="checkoutBackBtn">Back</button>
+        <button type="button" class="btn btn-primary btn-lg" id="checkoutNextBtn">Review Summary</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Portal Security Gate Modal (No Fake Hardcoded Passwords) -->
+  <div class="modal" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="adminModalTitle">Administrator Dashboard</h3>
+        <button type="button" class="circle-btn" data-close="adminModal" aria-label="Close admin modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="admin-lock-box">
+          <div class="admin-shield" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h4 style="font-family:var(--font-display);font-size:28px;color:var(--navy);margin:0 0 6px;">Protected Staff Area</h4>
+          <p style="color:var(--muted);font-size:14px;max-width:500px;margin:0 auto;">For security, administrator functions are locked until server-side authentication (Firebase Auth Google Sign-In) and Firestore authorization rules are connected. No hardcoded demo passwords are used.</p>
+
+          <div class="admin-modules-grid">
+            <div class="admin-module-item"><strong>Room Booking Management</strong><span>View check-ins, guests, and prevent double bookings</span></div>
+            <div class="admin-module-item"><strong>Hall Booking Management</strong><span>Manage wedding, reception, and meeting sessions</span></div>
+            <div class="admin-module-item"><strong>Booking Status Workflow</strong><span>Approve, hold, cancel, or mark confirmed bookings</span></div>
+            <div class="admin-module-item"><strong>Customer Information</strong><span>Authorized staff-only access to guest enquiries</span></div>
+            <div class="admin-module-item"><strong>Date-Wise Overview</strong><span>Real-time conflict-free calendar across all 13 spaces</span></div>
+            <div class="admin-module-item"><strong>Price &amp; Gallery Management</strong><span>Update tariffs, sound fees, and verified photographs</span></div>
+          </div>
+
+          <div class="info-banner" style="text-align:left;">
+            <strong>Ready to activate:</strong> Once connected to the Firebase + Firestore backend, authorised staff sign in securely with Google Sign-In to unlock all management panels above with real database persistence.
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot" style="justify-content:flex-end;">
+        <button type="button" class="btn btn-navy" data-close="adminModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Venue photo viewer" aria-hidden="true">
+    <button type="button" class="lb-close" id="lbCloseBtn" aria-label="Close photo viewer">&times;</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrevBtn" aria-label="Previous photo">&#8249;</button>
+    <div class="lightbox-stage">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <div class="lightbox-caption" id="lbCaption"></div>
+    <button type="button" class="lb-nav lb-next" id="lbNextBtn" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
